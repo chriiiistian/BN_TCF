@@ -1,0 +1,27 @@
+@startuml
+
+class punto {
+  - x: int
+  - y: int
+  + punto(int x = 0, int y = 0)
+  + setX(int): void
+  + getX(): int
+  + setY(int): void
+  + getY(): int
+  + print(): void
+}
+
+class nave {
+  - inizio: punto
+  - fine: punto
+  - lunghezza: int
+  + nave(const punto&, const punto&, int = 0)
+  + getLunghezza(): int
+  + print(): void
+  + getPuntiOccupati(): std::vector<punto>
+  + ~nave()
+}
+
+punto <.. nave : association
+
+@enduml
