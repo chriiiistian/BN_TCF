@@ -4,8 +4,11 @@ using namespace std;
 
 #include "../include/punto.h"
 
-punto::punto(int xValue, int yValue) : x (xValue) , y (yValue) {
+punto::punto(int xValue, int yValue) {
   
+    setX(xValue);
+    setY(yValue);
+    
 }
 
 void punto::setX(int xValue) {
@@ -34,4 +37,6 @@ bool punto::operator==(const punto &other) const {
 
 void punto::print() const {
   cout << '[' << getX() << ", " << getY() << ']';
+
 }
+
