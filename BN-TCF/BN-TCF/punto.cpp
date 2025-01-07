@@ -37,4 +37,6 @@ bool punto::operator==(const punto &other) const {
 
 void punto::print() const {
   cout << '[' << getX() << ", " << getY() << ']';
+
 }
+
